@@ -2428,12 +2428,12 @@
     "color": "#372272"
   },
   {
-    "title": "Tashiro Seminar 2027 at Kashi No Ki",
-    "url": "https://www.britishkendoassociation.com/events/event/tashiro-seminar-2027-at-kashi-no-ki/",
+    "title": "Seminar Led by Tashiro Sensei",
+    "url": "https://www.britishkendoassociation.com/events/event/seminar-led-by-tashiro-sensei/",
     "allDay": false,
     "start": "2027-03-06T10:00:00",
     "end": "2027-03-07T16:00:00",
-    "description": "March 6, 2027  10:00 am - 7, 2027  4:00 pm</br></br>For more information please check the link below: https://www.kashinokikendo.co.uk/post/tashiro-seminar-comes-to-kashi-no-ki-in-2027 &nbsp; Please register via the link below: https://docs.google.com/forms/d/e/1FAIpQLScSpvCp9PMQn6wx6NfLST20uJobeoYKZeUF61Ko9KG6fqffsg/viewform?usp=header",
+    "description": "March 6, 2027  10:00 am - 7, 2027  4:00 pm</br></br>Hosted by Kashi No Ki Kenyu Kai. Details to be given.",
     "organiser": 12,
     "className": [
       "eo-event-venue-west-notts-college",
@@ -2459,12 +2459,12 @@
     "color": "#372272"
   },
   {
-    "title": "Seminar Led by Tashiro Sensei",
-    "url": "https://www.britishkendoassociation.com/events/event/seminar-led-by-tashiro-sensei/",
+    "title": "Tashiro Seminar 2027 at Kashi No Ki",
+    "url": "https://www.britishkendoassociation.com/events/event/tashiro-seminar-2027-at-kashi-no-ki/",
     "allDay": false,
     "start": "2027-03-06T10:00:00",
     "end": "2027-03-07T16:00:00",
-    "description": "March 6, 2027  10:00 am - 7, 2027  4:00 pm</br></br>Hosted by Kashi No Ki Kenyu Kai. Details to be given.",
+    "description": "March 6, 2027  10:00 am - 7, 2027  4:00 pm</br></br>For more information please check the link below: https://www.kashinokikendo.co.uk/post/tashiro-seminar-comes-to-kashi-no-ki-in-2027 &nbsp; Please register via the link below: https://docs.google.com/forms/d/e/1FAIpQLScSpvCp9PMQn6wx6NfLST20uJobeoYKZeUF61Ko9KG6fqffsg/viewform?usp=header",
     "organiser": 12,
     "className": [
       "eo-event-venue-west-notts-college",
@@ -2641,6 +2641,33 @@
     "tags": [
       "grading",
       "seminar"
+    ],
+    "textColor": "#ffffff",
+    "color": "#372272"
+  },
+  {
+    "title": "Tonbo Cup 2027",
+    "url": "https://www.britishkendoassociation.com/events/event/tonbo-cup-2027/",
+    "allDay": true,
+    "start": "2027-08-14T00:00:00",
+    "end": "2027-08-15T00:00:00",
+    "description": "August 14, 2027 </br></br>Details to be given",
+    "organiser": 12,
+    "className": [
+      "eo-event-cat-kendo",
+      "eo-event-tag-taikai",
+      "eo-event-future",
+      "eo-all-day",
+      "eo-event",
+      "eo-future-event",
+      "category-kendo",
+      "tag-taikai"
+    ],
+    "category": [
+      "kendo"
+    ],
+    "tags": [
+      "taikai"
     ],
     "textColor": "#ffffff",
     "color": "#372272"
