@@ -149,34 +149,6 @@
     "color": "#372272"
   },
   {
-    "title": "Jodo Northern Seminar 2025",
-    "url": "https://www.britishkendoassociation.com/events/event/jodo-northern-seminar-2025/",
-    "allDay": true,
-    "start": "2025-11-01T00:00:00",
-    "end": "2025-11-03T00:00:00",
-    "description": "November 1 - 2, 2025 </br></br>Location: Kenton School, Drayton Road, Newcastle upon Tyne NE3 3RU NOTE: Access is via Kenton Road just south of the...",
-    "organiser": 3,
-    "className": [
-      "eo-event-venue-kenton-school",
-      "eo-event-cat-jodo",
-      "eo-event-past",
-      "eo-multi-day",
-      "eo-all-day",
-      "eo-event",
-      "eo-past-event",
-      "venue-kenton-school",
-      "category-jodo"
-    ],
-    "venue": 123,
-    "venue_slug": "kenton-school",
-    "category": [
-      "jodo"
-    ],
-    "tags": [],
-    "textColor": "#000000",
-    "color": "#ffbc70"
-  },
-  {
     "title": "Iaido Northern Seminar 2025",
     "url": "https://www.britishkendoassociation.com/events/event/iaido-northern-seminar-2025/",
     "allDay": true,
@@ -203,6 +175,34 @@
     "tags": [],
     "textColor": "#000000",
     "color": "#bbbbbb"
+  },
+  {
+    "title": "Jodo Northern Seminar 2025",
+    "url": "https://www.britishkendoassociation.com/events/event/jodo-northern-seminar-2025/",
+    "allDay": true,
+    "start": "2025-11-01T00:00:00",
+    "end": "2025-11-03T00:00:00",
+    "description": "November 1 - 2, 2025 </br></br>Location: Kenton School, Drayton Road, Newcastle upon Tyne NE3 3RU NOTE: Access is via Kenton Road just south of the...",
+    "organiser": 3,
+    "className": [
+      "eo-event-venue-kenton-school",
+      "eo-event-cat-jodo",
+      "eo-event-past",
+      "eo-multi-day",
+      "eo-all-day",
+      "eo-event",
+      "eo-past-event",
+      "venue-kenton-school",
+      "category-jodo"
+    ],
+    "venue": 123,
+    "venue_slug": "kenton-school",
+    "category": [
+      "jodo"
+    ],
+    "tags": [],
+    "textColor": "#000000",
+    "color": "#ffbc70"
   },
   {
     "title": "Ladies Kendo & Tea Party",
@@ -460,7 +460,7 @@
   },
   {
     "title": "Squad Kendo Training",
-    "url": "https://www.britishkendoassociation.com/events/event/squad-kendo-training-14/",
+    "url": "https://www.britishkendoassociation.com/events/event/squad-kendo-training-12/",
     "allDay": false,
     "start": "2025-12-13T12:30:00",
     "end": "2025-12-14T13:30:00",
@@ -494,7 +494,7 @@
   },
   {
     "title": "Squad Kendo Training",
-    "url": "https://www.britishkendoassociation.com/events/event/squad-kendo-training-12/",
+    "url": "https://www.britishkendoassociation.com/events/event/squad-kendo-training-14/",
     "allDay": false,
     "start": "2025-12-13T12:30:00",
     "end": "2025-12-14T13:30:00",
@@ -754,32 +754,6 @@
     "color": "#bbbbbb"
   },
   {
-    "title": "Iaido Intensive Training February 2026 \u2013 South Shields (North East)",
-    "url": "https://www.britishkendoassociation.com/events/event/iaido-intensive-training-february-2026-south-shields-north-east/",
-    "allDay": false,
-    "start": "2026-02-22T09:15:00",
-    "end": "2026-02-22T16:30:00",
-    "description": "February 22, 2026  9:15 am - 4:30 pm</br></br>Location: Harton Academy Lisle Road South Shields Tyne &amp; Wear NE34 6DL Important! There will not be time for participants...",
-    "organiser": 3,
-    "className": [
-      "eo-event-venue-harton-academy",
-      "eo-event-cat-iaido",
-      "eo-event-past",
-      "eo-event",
-      "eo-past-event",
-      "venue-harton-academy",
-      "category-iaido"
-    ],
-    "venue": 249,
-    "venue_slug": "harton-academy",
-    "category": [
-      "iaido"
-    ],
-    "tags": [],
-    "textColor": "#000000",
-    "color": "#bbbbbb"
-  },
-  {
     "title": "Iaido Intensive Training February 2026 \u2013 Wythall (West Midlands)",
     "url": "https://www.britishkendoassociation.com/events/event/iaido-intensive-training-february-2026-wythall-west-midlands/",
     "allDay": false,
@@ -798,6 +772,32 @@
     ],
     "venue": 19,
     "venue_slug": "woodrush-sports-centre-birmingham",
+    "category": [
+      "iaido"
+    ],
+    "tags": [],
+    "textColor": "#000000",
+    "color": "#bbbbbb"
+  },
+  {
+    "title": "Iaido Intensive Training February 2026 \u2013 South Shields (North East)",
+    "url": "https://www.britishkendoassociation.com/events/event/iaido-intensive-training-february-2026-south-shields-north-east/",
+    "allDay": false,
+    "start": "2026-02-22T09:15:00",
+    "end": "2026-02-22T16:30:00",
+    "description": "February 22, 2026  9:15 am - 4:30 pm</br></br>Location: Harton Academy Lisle Road South Shields Tyne &amp; Wear NE34 6DL Important! There will not be time for participants...",
+    "organiser": 3,
+    "className": [
+      "eo-event-venue-harton-academy",
+      "eo-event-cat-iaido",
+      "eo-event-past",
+      "eo-event",
+      "eo-past-event",
+      "venue-harton-academy",
+      "category-iaido"
+    ],
+    "venue": 249,
+    "venue_slug": "harton-academy",
     "category": [
       "iaido"
     ],
@@ -1235,33 +1235,6 @@
     "color": "#372272"
   },
   {
-    "title": "Jodo West Midlands Seminar 2026",
-    "url": "https://www.britishkendoassociation.com/events/event/jodo-west-midlands-seminar-2026/",
-    "allDay": false,
-    "start": "2026-05-16T09:00:00",
-    "end": "2026-05-17T16:00:00",
-    "description": "May 16, 2026  9:00 am - 17, 2026  4:00 pm</br></br>Location: Shenley Academy, Shenley Lane, Birmingham, West Midlands B29 4HE Times: Saturday - 09:30 Registration for a 10:30 start -...",
-    "organiser": 3,
-    "className": [
-      "eo-event-venue-shenley-academy",
-      "eo-event-cat-jodo",
-      "eo-event-past",
-      "eo-multi-day",
-      "eo-event",
-      "eo-past-event",
-      "venue-shenley-academy",
-      "category-jodo"
-    ],
-    "venue": 244,
-    "venue_slug": "shenley-academy",
-    "category": [
-      "jodo"
-    ],
-    "tags": [],
-    "textColor": "#000000",
-    "color": "#ffbc70"
-  },
-  {
     "title": "Iaido West Midlands Seminar 2026",
     "url": "https://www.britishkendoassociation.com/events/event/iaido-west-midlands-seminar-2026/",
     "allDay": false,
@@ -1287,6 +1260,33 @@
     "tags": [],
     "textColor": "#000000",
     "color": "#bbbbbb"
+  },
+  {
+    "title": "Jodo West Midlands Seminar 2026",
+    "url": "https://www.britishkendoassociation.com/events/event/jodo-west-midlands-seminar-2026/",
+    "allDay": false,
+    "start": "2026-05-16T09:00:00",
+    "end": "2026-05-17T16:00:00",
+    "description": "May 16, 2026  9:00 am - 17, 2026  4:00 pm</br></br>Location: Shenley Academy, Shenley Lane, Birmingham, West Midlands B29 4HE Times: Saturday - 09:30 Registration for a 10:30 start -...",
+    "organiser": 3,
+    "className": [
+      "eo-event-venue-shenley-academy",
+      "eo-event-cat-jodo",
+      "eo-event-past",
+      "eo-multi-day",
+      "eo-event",
+      "eo-past-event",
+      "venue-shenley-academy",
+      "category-jodo"
+    ],
+    "venue": 244,
+    "venue_slug": "shenley-academy",
+    "category": [
+      "jodo"
+    ],
+    "tags": [],
+    "textColor": "#000000",
+    "color": "#ffbc70"
   },
   {
     "title": "Iaido Nationals 2026 & Intensive Training",
@@ -2199,33 +2199,6 @@
     "color": "#372272"
   },
   {
-    "title": "Iaido Northern Seminar 2026",
-    "url": "https://www.britishkendoassociation.com/events/event/iaido-northern-seminar-2026/",
-    "allDay": false,
-    "start": "2026-11-21T09:30:00",
-    "end": "2026-11-22T17:00:00",
-    "description": "November 21, 2026  9:30 am - 22, 2026  5:00 pm</br></br>Location: Boldon School, New Road, Boldon Colliery, Tyne and Wear NE35 9DZ Times: Saturday - 09:30 Registration for a 10:00...",
-    "organiser": 3,
-    "className": [
-      "eo-event-venue-boldon-school",
-      "eo-event-cat-iaido",
-      "eo-event-past",
-      "eo-multi-day",
-      "eo-event",
-      "eo-past-event",
-      "venue-boldon-school",
-      "category-iaido"
-    ],
-    "venue": 256,
-    "venue_slug": "boldon-school",
-    "category": [
-      "iaido"
-    ],
-    "tags": [],
-    "textColor": "#000000",
-    "color": "#bbbbbb"
-  },
-  {
     "title": "Jodo Northern Seminar 2026",
     "url": "https://www.britishkendoassociation.com/events/event/jodo-northern-seminar-2026/",
     "allDay": false,
@@ -2251,6 +2224,33 @@
     "tags": [],
     "textColor": "#000000",
     "color": "#ffbc70"
+  },
+  {
+    "title": "Iaido Northern Seminar 2026",
+    "url": "https://www.britishkendoassociation.com/events/event/iaido-northern-seminar-2026/",
+    "allDay": false,
+    "start": "2026-11-21T09:30:00",
+    "end": "2026-11-22T17:00:00",
+    "description": "November 21, 2026  9:30 am - 22, 2026  5:00 pm</br></br>Location: Boldon School, New Road, Boldon Colliery, Tyne and Wear NE35 9DZ Times: Saturday - 09:30 Registration for a 10:00...",
+    "organiser": 3,
+    "className": [
+      "eo-event-venue-boldon-school",
+      "eo-event-cat-iaido",
+      "eo-event-past",
+      "eo-multi-day",
+      "eo-event",
+      "eo-past-event",
+      "venue-boldon-school",
+      "category-iaido"
+    ],
+    "venue": 256,
+    "venue_slug": "boldon-school",
+    "category": [
+      "iaido"
+    ],
+    "tags": [],
+    "textColor": "#000000",
+    "color": "#bbbbbb"
   },
   {
     "title": "Nenriki Dojo 60th Anniversary: Referees Seminar / Godogeiko / Celebratory Dinner",
@@ -2339,6 +2339,32 @@
     "tags": [],
     "textColor": "#ffffff",
     "color": "#372272"
+  },
+  {
+    "title": "Jodo Kangeiko 2027",
+    "url": "https://www.britishkendoassociation.com/events/event/jodo-kangeiko-2027/",
+    "allDay": false,
+    "start": "2027-01-23T09:00:00",
+    "end": "2027-01-23T17:00:00",
+    "description": "January 23, 2027  9:00 am - 5:00 pm</br></br>Times: Kangeiko - 09:00 Registration for a 9:30 start - 17:00 finish Costs: \u00a315 flat rate Location: Mill Mead Hall,...",
+    "organiser": 3,
+    "className": [
+      "eo-event-venue-kenmukan-dojo",
+      "eo-event-cat-jodo",
+      "eo-event-future",
+      "eo-event",
+      "eo-future-event",
+      "venue-kenmukan-dojo",
+      "category-jodo"
+    ],
+    "venue": 25,
+    "venue_slug": "kenmukan-dojo",
+    "category": [
+      "jodo"
+    ],
+    "tags": [],
+    "textColor": "#000000",
+    "color": "#ffbc70"
   },
   {
     "title": "Greyfriars Cup 2027",
@@ -2551,6 +2577,60 @@
     "color": "#372272"
   },
   {
+    "title": "[TENTATIVE] Iaido Spring Seminar & Grading 2027",
+    "url": "https://www.britishkendoassociation.com/events/event/tentative-iaido-spring-seminar-2027/",
+    "allDay": false,
+    "start": "2027-03-20T09:00:00",
+    "end": "2027-03-21T17:00:00",
+    "description": "March 20, 2027  9:00 am - 21, 2027  5:00 pm</br></br>PLEASE NOTE: This event's date/location is currently tentative. This notice will disappear when location booking and dates are confirmed. Location:...",
+    "organiser": 3,
+    "className": [
+      "eo-event-venue-didcot-girls-school",
+      "eo-event-cat-iaido",
+      "eo-event-future",
+      "eo-multi-day",
+      "eo-event",
+      "eo-future-event",
+      "venue-didcot-girls-school",
+      "category-iaido"
+    ],
+    "venue": 252,
+    "venue_slug": "didcot-girls-school",
+    "category": [
+      "iaido"
+    ],
+    "tags": [],
+    "textColor": "#000000",
+    "color": "#bbbbbb"
+  },
+  {
+    "title": "[TENTATIVE] Jodo Spring Seminar & Grading 2027",
+    "url": "https://www.britishkendoassociation.com/events/event/tentative-jodo-spring-seminar-2027/",
+    "allDay": false,
+    "start": "2027-03-20T09:00:00",
+    "end": "2027-03-21T17:00:00",
+    "description": "March 20, 2027  9:00 am - 21, 2027  5:00 pm</br></br>PLEASE NOTE: This event's date/location is currently tentative. This notice will disappear when location booking and dates are confirmed. Location:...",
+    "organiser": 3,
+    "className": [
+      "eo-event-venue-didcot-girls-school",
+      "eo-event-cat-jodo",
+      "eo-event-future",
+      "eo-multi-day",
+      "eo-event",
+      "eo-future-event",
+      "venue-didcot-girls-school",
+      "category-jodo"
+    ],
+    "venue": 252,
+    "venue_slug": "didcot-girls-school",
+    "category": [
+      "jodo"
+    ],
+    "tags": [],
+    "textColor": "#000000",
+    "color": "#ffbc70"
+  },
+  {
     "title": "Kaizen Cup Kendo Taikai",
     "url": "https://www.britishkendoassociation.com/events/event/kaizen-cup-kendo-taikai/",
     "allDay": false,
@@ -2612,6 +2692,110 @@
     "color": "#372272"
   },
   {
+    "title": "[TENTATIVE] Iaido Scottish Seminar & Grading 2027",
+    "url": "https://www.britishkendoassociation.com/events/event/tentative-iaido-scottish-seminar-2027/",
+    "allDay": false,
+    "start": "2027-04-10T09:00:00",
+    "end": "2027-04-11T17:00:00",
+    "description": "April 10, 2027  9:00 am - 11, 2027  5:00 pm</br></br>PLEASE NOTE: This event's date/location is currently tentative. This notice will disappear when location booking and dates are confirmed. Location:...",
+    "organiser": 3,
+    "className": [
+      "eo-event-venue-queen-margaret-university",
+      "eo-event-cat-iaido",
+      "eo-event-future",
+      "eo-multi-day",
+      "eo-event",
+      "eo-future-event",
+      "venue-queen-margaret-university",
+      "category-iaido"
+    ],
+    "venue": 49,
+    "venue_slug": "queen-margaret-university",
+    "category": [
+      "iaido"
+    ],
+    "tags": [],
+    "textColor": "#000000",
+    "color": "#bbbbbb"
+  },
+  {
+    "title": "[TENTATIVE] Jodo Nationals 2026",
+    "url": "https://www.britishkendoassociation.com/events/event/tentative-jodo-nationals-2026/",
+    "allDay": false,
+    "start": "2027-04-17T09:30:00",
+    "end": "2027-04-18T16:45:00",
+    "description": "April 17, 2027  9:30 am - 18, 2027  4:45 pm</br></br>PLEASE NOTE: This event's date/location is currently tentative. This notice will disappear when location booking and dates are confirmed. Location:...",
+    "organiser": 3,
+    "className": [
+      "eo-event-cat-jodo",
+      "eo-event-future",
+      "eo-multi-day",
+      "eo-event",
+      "eo-future-event",
+      "category-jodo"
+    ],
+    "category": [
+      "jodo"
+    ],
+    "tags": [],
+    "textColor": "#000000",
+    "color": "#ffbc70"
+  },
+  {
+    "title": "Iaido West Midlands Seminar & Grading 2027",
+    "url": "https://www.britishkendoassociation.com/events/event/iaido-west-midlands-seminar-2027/",
+    "allDay": false,
+    "start": "2027-05-22T09:30:00",
+    "end": "2027-05-23T17:00:00",
+    "description": "May 22, 2027  9:30 am - 23, 2027  5:00 pm</br></br>Location: Doug Ellis Sports Centre Wellhead Lane Perry Barr Birmingham B42 2SY Note: This is NOT the same location as...",
+    "organiser": 3,
+    "className": [
+      "eo-event-venue-doug-ellis-sports-centre",
+      "eo-event-cat-iaido",
+      "eo-event-future",
+      "eo-multi-day",
+      "eo-event",
+      "eo-future-event",
+      "venue-doug-ellis-sports-centre",
+      "category-iaido"
+    ],
+    "venue": 264,
+    "venue_slug": "doug-ellis-sports-centre",
+    "category": [
+      "iaido"
+    ],
+    "tags": [],
+    "textColor": "#000000",
+    "color": "#bbbbbb"
+  },
+  {
+    "title": "Jodo West Midlands Seminar & Grading 2027",
+    "url": "https://www.britishkendoassociation.com/events/event/jodo-west-midlands-seminar-2027/",
+    "allDay": false,
+    "start": "2027-05-22T09:30:00",
+    "end": "2027-05-23T17:00:00",
+    "description": "May 22, 2027  9:30 am - 23, 2027  5:00 pm</br></br>Location: Doug Ellis Sports Centre Wellhead Lane Perry Barr Birmingham B42 2SY Note: This is NOT the same location as...",
+    "organiser": 3,
+    "className": [
+      "eo-event-venue-doug-ellis-sports-centre",
+      "eo-event-cat-jodo",
+      "eo-event-future",
+      "eo-multi-day",
+      "eo-event",
+      "eo-future-event",
+      "venue-doug-ellis-sports-centre",
+      "category-jodo"
+    ],
+    "venue": 264,
+    "venue_slug": "doug-ellis-sports-centre",
+    "category": [
+      "jodo"
+    ],
+    "tags": [],
+    "textColor": "#000000",
+    "color": "#ffbc70"
+  },
+  {
     "title": "Western Kendo Seminar & Grading 2027",
     "url": "https://www.britishkendoassociation.com/events/event/western-kendo-seminar-grading-2027/",
     "allDay": false,
@@ -2644,6 +2828,106 @@
     ],
     "textColor": "#ffffff",
     "color": "#372272"
+  },
+  {
+    "title": "[TENTATIVE] Iaido Nationals 2027",
+    "url": "https://www.britishkendoassociation.com/events/event/tentative-iaido-nationals-2027/",
+    "allDay": false,
+    "start": "2027-06-12T09:30:00",
+    "end": "2027-06-13T17:00:00",
+    "description": "June 12, 2027  9:30 am - 13, 2027  5:00 pm</br></br>PLEASE NOTE: This event's date/location is currently tentative. This notice will disappear when location booking and dates are confirmed. Location:...",
+    "organiser": 3,
+    "className": [
+      "eo-event-cat-iaido",
+      "eo-event-future",
+      "eo-multi-day",
+      "eo-event",
+      "eo-future-event",
+      "category-iaido"
+    ],
+    "category": [
+      "iaido"
+    ],
+    "tags": [],
+    "textColor": "#000000",
+    "color": "#bbbbbb"
+  },
+  {
+    "title": "[TENTATIVE] Jodo Koryu Seminar 2027",
+    "url": "https://www.britishkendoassociation.com/events/event/tentative-jodo-koryu-seminar-2027/",
+    "allDay": false,
+    "start": "2027-07-03T09:00:00",
+    "end": "2027-07-04T17:00:00",
+    "description": "July 3, 2027  9:00 am - 4, 2027  5:00 pm</br></br>Location: Newcastle TBC Times: 09:00 Arrival for a 09:30 start - 17:00 finish Costs: Please note, the early booking discount...",
+    "organiser": 3,
+    "className": [
+      "eo-event-cat-jodo",
+      "eo-event-future",
+      "eo-multi-day",
+      "eo-event",
+      "eo-future-event",
+      "category-jodo"
+    ],
+    "category": [
+      "jodo"
+    ],
+    "tags": [],
+    "textColor": "#000000",
+    "color": "#ffbc70"
+  },
+  {
+    "title": "Jodo Summer Seminar & Grading 2027",
+    "url": "https://www.britishkendoassociation.com/events/event/jodo-summer-seminar-grading-2027/",
+    "allDay": false,
+    "start": "2027-07-31T09:00:00",
+    "end": "2027-08-02T17:00:00",
+    "description": "July 31, 2027  9:00 am - August 2, 2027  5:00 pm</br></br>Location: Surrey Sports Park, Richard Meyjes Road, University of Surrey, Guildford, SURREY GU2 7AD Times: Saturday - 09:00 Registration for...",
+    "organiser": 3,
+    "className": [
+      "eo-event-venue-surrey-sports-park",
+      "eo-event-cat-jodo",
+      "eo-event-future",
+      "eo-multi-day",
+      "eo-event",
+      "eo-future-event",
+      "venue-surrey-sports-park",
+      "category-jodo"
+    ],
+    "venue": 130,
+    "venue_slug": "surrey-sports-park",
+    "category": [
+      "jodo"
+    ],
+    "tags": [],
+    "textColor": "#000000",
+    "color": "#ffbc70"
+  },
+  {
+    "title": "Iaido Summer Seminar & Grading 2027",
+    "url": "https://www.britishkendoassociation.com/events/event/iaido-summer-seminar-grading-2027/",
+    "allDay": false,
+    "start": "2027-08-13T09:00:00",
+    "end": "2027-08-15T17:00:00",
+    "description": "August 13, 2027  9:00 am - 15, 2027  5:00 pm</br></br>Location: Surrey Sports Park, Richard Meyjes Road, University of Surrey, Guildford, SURREY GU2 7AD Times: Friday - 09:00 Registration for...",
+    "organiser": 3,
+    "className": [
+      "eo-event-venue-surrey-sports-park",
+      "eo-event-cat-iaido",
+      "eo-event-future",
+      "eo-multi-day",
+      "eo-event",
+      "eo-future-event",
+      "venue-surrey-sports-park",
+      "category-iaido"
+    ],
+    "venue": 130,
+    "venue_slug": "surrey-sports-park",
+    "category": [
+      "iaido"
+    ],
+    "tags": [],
+    "textColor": "#000000",
+    "color": "#bbbbbb"
   },
   {
     "title": "Tonbo Cup 2027",
@@ -2702,5 +2986,59 @@
     ],
     "textColor": "#ffffff",
     "color": "#372272"
+  },
+  {
+    "title": "[TENTATIVE] Jodo Northern Seminar 2027 & Grading",
+    "url": "https://www.britishkendoassociation.com/events/event/tentative-jodo-northern-seminar-2027-grading/",
+    "allDay": false,
+    "start": "2027-11-20T09:00:00",
+    "end": "2027-11-21T17:00:00",
+    "description": "November 20, 2027  9:00 am - 21, 2027  5:00 pm</br></br>PLEASE NOTE: This event's date/location is currently tentative. This notice will disappear when location booking and dates are confirmed. Location:...",
+    "organiser": 3,
+    "className": [
+      "eo-event-venue-boldon-school",
+      "eo-event-cat-jodo",
+      "eo-event-future",
+      "eo-multi-day",
+      "eo-event",
+      "eo-future-event",
+      "venue-boldon-school",
+      "category-jodo"
+    ],
+    "venue": 256,
+    "venue_slug": "boldon-school",
+    "category": [
+      "jodo"
+    ],
+    "tags": [],
+    "textColor": "#000000",
+    "color": "#ffbc70"
+  },
+  {
+    "title": "[TENTATIVE] Iaido Northern Seminar 2027 & Grading",
+    "url": "https://www.britishkendoassociation.com/events/event/tentative-iaido-northern-seminar-2027-grading/",
+    "allDay": false,
+    "start": "2027-11-20T09:00:00",
+    "end": "2027-11-21T17:00:00",
+    "description": "November 20, 2027  9:00 am - 21, 2027  5:00 pm</br></br>PLEASE NOTE: This event's date/location is currently tentative. This notice will disappear when location booking and dates are confirmed. Location:...",
+    "organiser": 3,
+    "className": [
+      "eo-event-venue-boldon-school",
+      "eo-event-cat-iaido",
+      "eo-event-future",
+      "eo-multi-day",
+      "eo-event",
+      "eo-future-event",
+      "venue-boldon-school",
+      "category-iaido"
+    ],
+    "venue": 256,
+    "venue_slug": "boldon-school",
+    "category": [
+      "iaido"
+    ],
+    "tags": [],
+    "textColor": "#000000",
+    "color": "#bbbbbb"
   }
 ]
