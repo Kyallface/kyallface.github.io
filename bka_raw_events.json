@@ -149,34 +149,6 @@
     "color": "#372272"
   },
   {
-    "title": "Iaido Northern Seminar 2025",
-    "url": "https://www.britishkendoassociation.com/events/event/iaido-northern-seminar-2025/",
-    "allDay": true,
-    "start": "2025-11-01T00:00:00",
-    "end": "2025-11-03T00:00:00",
-    "description": "November 1 - 2, 2025 </br></br>Location: Kenton School, Drayton Road, Newcastle upon Tyne NE3 3RU NOTE: Access is via Kenton Road just south of the...",
-    "organiser": 3,
-    "className": [
-      "eo-event-venue-kenton-school",
-      "eo-event-cat-iaido",
-      "eo-event-past",
-      "eo-multi-day",
-      "eo-all-day",
-      "eo-event",
-      "eo-past-event",
-      "venue-kenton-school",
-      "category-iaido"
-    ],
-    "venue": 123,
-    "venue_slug": "kenton-school",
-    "category": [
-      "iaido"
-    ],
-    "tags": [],
-    "textColor": "#000000",
-    "color": "#bbbbbb"
-  },
-  {
     "title": "Jodo Northern Seminar 2025",
     "url": "https://www.britishkendoassociation.com/events/event/jodo-northern-seminar-2025/",
     "allDay": true,
@@ -203,6 +175,34 @@
     "tags": [],
     "textColor": "#000000",
     "color": "#ffbc70"
+  },
+  {
+    "title": "Iaido Northern Seminar 2025",
+    "url": "https://www.britishkendoassociation.com/events/event/iaido-northern-seminar-2025/",
+    "allDay": true,
+    "start": "2025-11-01T00:00:00",
+    "end": "2025-11-03T00:00:00",
+    "description": "November 1 - 2, 2025 </br></br>Location: Kenton School, Drayton Road, Newcastle upon Tyne NE3 3RU NOTE: Access is via Kenton Road just south of the...",
+    "organiser": 3,
+    "className": [
+      "eo-event-venue-kenton-school",
+      "eo-event-cat-iaido",
+      "eo-event-past",
+      "eo-multi-day",
+      "eo-all-day",
+      "eo-event",
+      "eo-past-event",
+      "venue-kenton-school",
+      "category-iaido"
+    ],
+    "venue": 123,
+    "venue_slug": "kenton-school",
+    "category": [
+      "iaido"
+    ],
+    "tags": [],
+    "textColor": "#000000",
+    "color": "#bbbbbb"
   },
   {
     "title": "Ladies Kendo & Tea Party",
@@ -754,32 +754,6 @@
     "color": "#bbbbbb"
   },
   {
-    "title": "Iaido Intensive Training February 2026 \u2013 Wythall (West Midlands)",
-    "url": "https://www.britishkendoassociation.com/events/event/iaido-intensive-training-february-2026-wythall-west-midlands/",
-    "allDay": false,
-    "start": "2026-02-22T09:15:00",
-    "end": "2026-02-22T16:30:00",
-    "description": "February 22, 2026  9:15 am - 4:30 pm</br></br>Location: Woodrush High School Shawhurst Lane Wythall Worcestershire B47 5JW Important! There will not be time for participants to leave...",
-    "organiser": 3,
-    "className": [
-      "eo-event-venue-woodrush-sports-centre-birmingham",
-      "eo-event-cat-iaido",
-      "eo-event-past",
-      "eo-event",
-      "eo-past-event",
-      "venue-woodrush-sports-centre-birmingham",
-      "category-iaido"
-    ],
-    "venue": 19,
-    "venue_slug": "woodrush-sports-centre-birmingham",
-    "category": [
-      "iaido"
-    ],
-    "tags": [],
-    "textColor": "#000000",
-    "color": "#bbbbbb"
-  },
-  {
     "title": "Iaido Intensive Training February 2026 \u2013 South Shields (North East)",
     "url": "https://www.britishkendoassociation.com/events/event/iaido-intensive-training-february-2026-south-shields-north-east/",
     "allDay": false,
@@ -798,6 +772,32 @@
     ],
     "venue": 249,
     "venue_slug": "harton-academy",
+    "category": [
+      "iaido"
+    ],
+    "tags": [],
+    "textColor": "#000000",
+    "color": "#bbbbbb"
+  },
+  {
+    "title": "Iaido Intensive Training February 2026 \u2013 Wythall (West Midlands)",
+    "url": "https://www.britishkendoassociation.com/events/event/iaido-intensive-training-february-2026-wythall-west-midlands/",
+    "allDay": false,
+    "start": "2026-02-22T09:15:00",
+    "end": "2026-02-22T16:30:00",
+    "description": "February 22, 2026  9:15 am - 4:30 pm</br></br>Location: Woodrush High School Shawhurst Lane Wythall Worcestershire B47 5JW Important! There will not be time for participants to leave...",
+    "organiser": 3,
+    "className": [
+      "eo-event-venue-woodrush-sports-centre-birmingham",
+      "eo-event-cat-iaido",
+      "eo-event-past",
+      "eo-event",
+      "eo-past-event",
+      "venue-woodrush-sports-centre-birmingham",
+      "category-iaido"
+    ],
+    "venue": 19,
+    "venue_slug": "woodrush-sports-centre-birmingham",
     "category": [
       "iaido"
     ],
