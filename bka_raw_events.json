@@ -2742,6 +2742,37 @@
     "color": "#ffbc70"
   },
   {
+    "title": "The BKA Glasgow Seminar & Grading",
+    "url": "https://www.britishkendoassociation.com/events/event/the-bka-glasgow-kendo-seminar-grading-2/",
+    "allDay": true,
+    "start": "2027-04-23T00:00:00",
+    "end": "2027-04-26T00:00:00",
+    "description": "April 23 - 25, 2027 </br></br>Details to be given",
+    "organiser": 12,
+    "className": [
+      "eo-event-cat-kendo",
+      "eo-event-tag-grading",
+      "eo-event-tag-seminar",
+      "eo-event-future",
+      "eo-multi-day",
+      "eo-all-day",
+      "eo-event",
+      "eo-future-event",
+      "category-kendo",
+      "tag-grading",
+      "tag-seminar"
+    ],
+    "category": [
+      "kendo"
+    ],
+    "tags": [
+      "grading",
+      "seminar"
+    ],
+    "textColor": "#ffffff",
+    "color": "#372272"
+  },
+  {
     "title": "Iaido West Midlands Seminar & Grading 2027",
     "url": "https://www.britishkendoassociation.com/events/event/iaido-west-midlands-seminar-2027/",
     "allDay": false,
